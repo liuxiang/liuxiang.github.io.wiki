@@ -2,7 +2,7 @@ Welcome to the liuxiang.github.io wiki!
 
 - 诊断调优
     - [压测调优.md](压测调优.md)
-
+    - [资源(CPU,memory,thread)相关快速诊断.md](资源(CPU,memory,thread)相关快速诊断.md)
 - 机器学习平台-模型运行
     - [认识Seldon.md](认识Seldon.md)
     - [认识MLflow.md](认识MLflow.md)
