@@ -8,6 +8,9 @@ Welcome to the liuxiang.github.io wiki!
     - [认识Seldon.md](认识Seldon.md)
     - [认识MLflow.md](认识MLflow.md)
 
+- 工作工具
+    - [IDEA - HTTP Client 体验.md](IDEA - HTTP Client 体验.md)
+
 - 运维
     - [Linux极简搭建nfs共享服务.md](Linux极简搭建nfs共享服务.md)
 
