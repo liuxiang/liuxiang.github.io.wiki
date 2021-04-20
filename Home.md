@@ -8,7 +8,7 @@ Welcome to the liuxiang.github.io wiki!
     - [认识Seldon.md](认识Seldon.md)
     - [认识MLflow.md](认识MLflow.md)
 
-- 工作工具
+- 效率工具
     - [IDEA - HTTP Client体验.md](IDEA-HTTP_Client体验.md)
     - [k8s桌面工具lens](https://www.cnblogs.com/larrydpk/p/13581705.html) `(网摘)` [github下载](https://github.com/lensapp/lens/releases)
 
