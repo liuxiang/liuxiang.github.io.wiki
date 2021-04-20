@@ -4,11 +4,11 @@ Welcome to the liuxiang.github.io wiki!
     - [压测调优.md](压测调优.md)
 
 - 机器学习平台-模型运行
-    - [认识Seldon.md](认识Seldon)
+    - [认识Seldon.md](认识Seldon.md)
     - [认识MLflow.md](认识MLflow.md)
 
 - 运维
-    - [Linux极简搭建nfs共享服务.md](Linux极简搭建nfs共享服务)
+    - [Linux极简搭建nfs共享服务.md](Linux极简搭建nfs共享服务.md)
 
 ---
 > [GitHub Wiki TOC generator](https://ecotrust-canada.github.io/markdown-toc/)
