@@ -12,7 +12,7 @@ Welcome to the liuxiang.github.io wiki!
 - 效率工具
     - [IDEA - HTTP Client体验.md](IDEA-HTTP_Client体验.md)
     - [k8s桌面工具lens](https://www.cnblogs.com/larrydpk/p/13581705.html) `(网摘)` [github下载](https://github.com/lensapp/lens/releases)
-    - [无限试用Beyond Compare代码.md](无限试用Beyond Compare代码.md)
+    - [无限试用Beyond Compare代码.md](无限试用Beyond_Compare代码.md)
 
 - 运维
     - [Linux极简搭建nfs共享服务.md](Linux极简搭建nfs共享服务.md)
