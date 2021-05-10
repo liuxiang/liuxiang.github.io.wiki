@@ -1,5 +1,7 @@
 Welcome to the liuxiang.github.io wiki!
 
+- 知识总结
+    - [技术修炼.md](技术修炼.md)
 - 诊断调优
     - [压测调优.md](压测调优.md)
     - [资源(CPU,memory,thread)相关快速诊断.md](资源(CPU,memory,thread)相关快速诊断.md)
